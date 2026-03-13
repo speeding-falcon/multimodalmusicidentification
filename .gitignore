@@ -1,0 +1,91 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution / build
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Hugging Face model cache
+*.cache/
+.cache/
+models/
+checkpoints/
+
+# Large data files
+*.csv
+*.tsv
+*.parquet
+*.feather
+
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.aac
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Image datasets
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+
+# Logs & outputs
+logs/
+*.log
+runs/
+outputs/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
