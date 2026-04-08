@@ -1,0 +1,23 @@
+============================================================
+  TITLE    : youth® - tell me why [NCS Release]
+  ARTIST   : Unknown
+  ALBUM    : Unknown
+  YEAR     : 2025-05-29
+  GENRE    : Unknown
+  DURATION : 0:02:42
+  SOURCE   : youth® - tell me why [NCS Release]_vocals.mp3
+  LANGUAGE : en
+  EXTRACTED: 2026-03-14 23:06:31
+============================================================
+
+── LYRICS ──────────────────────────────────────────
+
+People living around potential targets such as military bases and chemical plants may be advised to evade...
+...
+Take iron.
+
+── TIMESTAMPED ─────────────────────────────────────
+
+[00:00]  People living around potential targets such as military bases and chemical plants may be advised to evade...
+[02:31]  ...
+[02:40]  Take iron.

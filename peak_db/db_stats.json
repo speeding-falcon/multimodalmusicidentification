@@ -1,0 +1,16 @@
+{
+  "n_songs": 112,
+  "unique_hashes": 9703626,
+  "total_entries": 12576304,
+  "avg_per_song": 112288,
+  "fan_out": 15,
+  "min_amp_db": -40,
+  "sample_rate": 22050,
+  "fft_size": 4096,
+  "hop_length": 512,
+  "time_min": 2,
+  "time_max": 200,
+  "neighborhood": 20,
+  "build_time_sec": 1869.2,
+  "errors": []
+}

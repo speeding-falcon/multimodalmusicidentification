@@ -1,0 +1,8 @@
+{
+  "trained_at": "2026-03-16T10:09:40.998084",
+  "model_name": "all-MiniLM-L6-v2",
+  "num_songs": 113,
+  "num_chunks": 421,
+  "embedding_dim": 384,
+  "tfidf_vocab_size": 13173
+}
